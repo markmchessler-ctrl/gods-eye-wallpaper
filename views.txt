@@ -1,0 +1,7 @@
+# One view per line: Title|URL
+# Build each view in the app at http://localhost:4173, click Share Link,
+# paste the link here and put ?embed=1 before the #.
+Orbital|http://localhost:4173/?embed=1#PASTE_SHARE_HASH_HERE
+Tri-State Air|http://localhost:4173/?embed=1#PASTE_SHARE_HASH_HERE
+Weather|http://localhost:4173/?embed=1#PASTE_SHARE_HASH_HERE
+Manhattan FLIR|http://localhost:4173/?embed=1#PASTE_SHARE_HASH_HERE
